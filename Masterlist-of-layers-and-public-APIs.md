@@ -189,9 +189,11 @@
 * https://developer.here.com/rest-apis/documentation/traffic/topics/introduction.html 
 
 ## Public Restrooms
+
 * http://www.programmableweb.com/api/sitorsquat 
 
 ## Free Wifi/No password required
+
 * http://maps.huntsvilleal.gov/arcgis/rest/services/Layers/PublicWiFiHotspots/MapServer 
 
 ## Tornado Shelters
@@ -215,11 +217,15 @@
 ## Swim Lessons
 
 ## Bowling / Mini Golf / Billiards / Darts / Arcades
+
 * https://developers.google.com/places/supported_types
 
 ## Polling places (places to vote)
+
 ## Dump/Trash/Recycling Places
+
 * http://maps.huntsvilleal.gov/arcgis/rest/services/Layers/RecyclingFacilities/MapServer 
+
 ## Soup Kitchens/Homeless Shelters
 
 ## Libraries

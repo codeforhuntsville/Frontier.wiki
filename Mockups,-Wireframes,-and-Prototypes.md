@@ -20,3 +20,4 @@ Here are some prototypes of the design of Frontier done using a variety of techn
 - [Prototype of Home screen](http://codepen.io/chadxz/full/waobOw/)
 - [Prototype of List view](http://codepen.io/chrisbeaman/full/waJjxq)
 - [Prototype of the Map view](http://codepen.io/syjulian/pen/WvOpZo)
+- [Proof-of-concept client-side only prototype](https://github.com/codeforhuntsville/Frontier-UI)
